@@ -18,7 +18,7 @@ test('every language of the app has the whole terms and a link to them', () => {
 test('every language says the same numbers, services and contact', () => {
     for (const language of LANGUAGES) {
         const text = part(language).replace(/<[^>]+>/g, ' ');
-        for (const word of ['1.3.0', '2026', '27', 'UTC', 'EClaw', 'Muse', 'MiniMax', 'Hank Huang', 'support@eclawbot.com']) {
+        for (const word of ['1.3.0', '2026', '31', 'UTC', 'EClaw', 'Muse', 'MiniMax', 'Hank Huang', 'support@eclawbot.com']) {
             assert.ok(text.includes(word), `${language}: ${word}`);
         }
         assert.ok(/2[.,\s\u00a0]?000/.test(text), language + ': 2000');

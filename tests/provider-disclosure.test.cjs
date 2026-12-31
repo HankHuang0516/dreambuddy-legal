@@ -22,6 +22,6 @@ test('both languages name both reply services in words that hold before and afte
         assert.ok(/https:\/\/www\.minimax\.io\/privacy-policy-v2\.html/.test(part), 'MiniMax link missing');
         assert.ok(/https:\/\/www\.meta\.com\/help\/superintelligence\/4532990443643263\//.test(part), 'Meta link missing');
     }
-    assert.ok(/最後更新：2026 年 12 月 27 日/.test(zh), 'Chinese date missing');
-    assert.ok(/Last updated: December 27, 2026/.test(en), 'English date missing');
+    assert.ok(/最後更新：2026 年 12 月 31 日/.test(zh), 'Chinese date missing');
+    assert.ok(/Last updated: December 31, 2026/.test(en), 'English date missing');
 });
